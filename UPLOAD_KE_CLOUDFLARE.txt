@@ -1,0 +1,12 @@
+TANAH RAYA — FINAL STATIC DEPLOYMENT
+
+1. Open a terminal in this folder.
+2. Run: npm install
+3. Run: npm run build
+4. Wait until the build finishes successfully.
+5. A new folder named "out" will appear.
+6. In Cloudflare Pages, create a Production deployment.
+7. Drag and drop the entire "out" folder.
+
+Do not upload the source ZIP, .next, dist, or node_modules.
+Only upload the generated "out" folder.
